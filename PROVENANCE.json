@@ -1,0 +1,3175 @@
+{
+  "scope": "Result aggregation and paired statistics only; no training code, model checkpoints, or raw EEG are included.",
+  "normalization": "All numeric values in the per-run CSVs are retained verbatim as text; subject and seed are taken from the source filename. Variant and dataset labels are descriptive metadata.",
+  "source_container": {
+    "file": "trirouter_reviewer_results_and_responses.zip",
+    "sha256": "4d2821869664237a7c9a144a21e56d7102664462b3324c8f5270a02e99fb6a4c"
+  },
+  "source_archives": [
+    {
+      "file": "reviewer_routing_results.tar.gz",
+      "sha256": "b4fb8a7e2d1590c1f15a1d2b51d20bf466c017e41d27ac6a2f2e8d5bf6576675",
+      "size_bytes": 284010
+    },
+    {
+      "file": "01/reviewer_bandpower_results.tar.gz",
+      "sha256": "db19ecee8a57787600103a317d207ed9e932325d7adc6e71eafbe0f0553dca5f",
+      "size_bytes": 487042
+    },
+    {
+      "file": "01/reviewer_regional_dsf_results.tar.gz",
+      "sha256": "fa9fec5d254bf53926419bec76fbe73d16fe90ee1e4d0aec3f83bfc55c870d10",
+      "size_bytes": 18349
+    },
+    {
+      "file": "01/reviewer_remaining_results.tar.gz",
+      "sha256": "6da7f1653265eabae596befaa82d2c012e538fc9bffafb8dc1ae726c16e02e17",
+      "size_bytes": 69988
+    }
+  ],
+  "source_members": [
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub1_seed13_missing.csv",
+      "sha256": "93649071eb8957491bb26c1d93edac7a176e0a87e7d97a51f5b91a158a4d1b41",
+      "size_bytes": 201,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub1_seed42_missing.csv",
+      "sha256": "d0582fbbec77941cc86c5c0fb471a8c98b708022e8465dbddf436effe29d9545",
+      "size_bytes": 187,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub1_seed7_missing.csv",
+      "sha256": "b1de642c070f2f833c249a1905ad3d65c966e17aec9f75616860f4aa4e7e48bf",
+      "size_bytes": 199,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub2_seed13_missing.csv",
+      "sha256": "eab2863f5ced7ee32eb3675f8c6cd92e15d3dc5d8053c5227ebe8cf0269fecc7",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub2_seed42_missing.csv",
+      "sha256": "2f36a5fc0f2fcdb3039c0ef74e7bf677aecc240e5524449d7bb276f239f39bcf",
+      "size_bytes": 199,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub2_seed7_missing.csv",
+      "sha256": "2f26b6943a512998b0e80535a4eb6b2189cd8503fa9f6b1d3594a7dce6623f98",
+      "size_bytes": 202,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub3_seed13_missing.csv",
+      "sha256": "d21a5501672cf9cc6dadabf7c1d5efa861fc8df65c9e1909086841de59d99fa2",
+      "size_bytes": 177,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub3_seed42_missing.csv",
+      "sha256": "1536b475ba62a2d0032d89798aaa2b318653514a5fd90774ef6aa4ec1dc3f237",
+      "size_bytes": 189,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub3_seed7_missing.csv",
+      "sha256": "3e3af80662ba4e07731fc245cc9aad8ffd9808b539ffb6c83b60c3c2f02f5ee0",
+      "size_bytes": 187,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub4_seed13_missing.csv",
+      "sha256": "74846681208eea0f7d17d2cda3bc60659b3d319fd420840d53692ff9a54910e1",
+      "size_bytes": 199,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub4_seed42_missing.csv",
+      "sha256": "8f99f7765c2c5660497604663973260912f9d5dcf13cffbdb671e964e581d0b7",
+      "size_bytes": 199,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub4_seed7_missing.csv",
+      "sha256": "6ab9b38d450adf09f70b0e1375db94b6458f56842b2b02e1cb60768f30bd0261",
+      "size_bytes": 189,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub5_seed13_missing.csv",
+      "sha256": "140558369c1c7582621478341f37ab4c5c2728af20ad9a32082223879e0010f4",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub5_seed42_missing.csv",
+      "sha256": "ba1a73a71af1d06e8facd0b8805f3688b4f54ea4051de15f88f357ebdc2d7654",
+      "size_bytes": 201,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub5_seed7_missing.csv",
+      "sha256": "0c794696ebc18e1a0d7a6daa2e98f59097467e4e423f7e2634bd1d659a06a016",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub6_seed13_missing.csv",
+      "sha256": "b1beacf981e6fcc5b42fa40231a258d9c891264f9e6bf3788e7cedf8a71be775",
+      "size_bytes": 199,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub6_seed42_missing.csv",
+      "sha256": "d8386875b7d8db3f4e0d83cd58cec32618dbabd9a23eadceb1ce4d3d1617387d",
+      "size_bytes": 161,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub6_seed7_missing.csv",
+      "sha256": "9f0b7ba06e94bdbfc7983e4cb900a5a072034ba0720ee77ecd01494af2cdba98",
+      "size_bytes": 187,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub7_seed13_missing.csv",
+      "sha256": "61e69f2441d8e5591d80969da2003fb0763ae3070c3b2445db9d51070d533ce7",
+      "size_bytes": 201,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub7_seed42_missing.csv",
+      "sha256": "778181deb41c16f63ea9b3dec470304239b3c0e07e8bd00b3862ba57cbc5666f",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub7_seed7_missing.csv",
+      "sha256": "3ed40ef439eaaa5b8044bd722af7291aa0ffda9f6b5b3415cce60a798dd71f3b",
+      "size_bytes": 186,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub8_seed13_missing.csv",
+      "sha256": "5d2ebd6465475b60fb81f0fb1750e85efea6fda4a3137f23c4a3a5c25222584c",
+      "size_bytes": 186,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub8_seed42_missing.csv",
+      "sha256": "f49e81da266ca3a543ea377df74140acae83971df6bb526570280ed1dfdd815f",
+      "size_bytes": 199,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub8_seed7_missing.csv",
+      "sha256": "2ad533bc9fc4487fd8dfa49dfd36b95f5b03de0a2f466a3efdd1ac274b59985f",
+      "size_bytes": 186,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub9_seed13_missing.csv",
+      "sha256": "15be32ca78afc256549994b4382c35fb0fdca5596d23459253894c8dfa35d289",
+      "size_bytes": 187,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub9_seed42_missing.csv",
+      "sha256": "42de8e636c223d229628528cdfc78d60141a1fc38b83712afbd42a059cb04a99",
+      "size_bytes": 199,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_reconstruct_bandpower_sub9_seed7_missing.csv",
+      "sha256": "009aceb42c9468dddaaccfd93900f3c80d28e355ba3d237bf962986afea1745c",
+      "size_bytes": 187,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub1_seed13_missing.csv",
+      "sha256": "aa185665a9dba6f9187a2b9a2639ef300103d588f98c77a2a4ff9b425cfc6b5c",
+      "size_bytes": 185,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub1_seed42_missing.csv",
+      "sha256": "24a7adda87938a1bee64fe743aa81dbff9eeb16ee475d8729070fb7233396e01",
+      "size_bytes": 198,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub1_seed7_missing.csv",
+      "sha256": "eb51cf1256283d68b39443db6afc410839c3a41e5960baf3b2e972364b25f1d8",
+      "size_bytes": 201,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub2_seed13_missing.csv",
+      "sha256": "e8a6088bd335a4fd39a8823c528aacb3ac49e8d29458d535e42d5671f7d9447f",
+      "size_bytes": 188,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub2_seed42_missing.csv",
+      "sha256": "ba581a486a7103b3ef5996304d550eb294ca72240d91d022356ed49fc1f3429c",
+      "size_bytes": 198,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub2_seed7_missing.csv",
+      "sha256": "ae51b5d415875f7b80d78b3cf36e01126325603e43c928bb9ae693459b6c21ce",
+      "size_bytes": 197,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub3_seed13_missing.csv",
+      "sha256": "a8c6152cd6983094a1f4dd535bcfeb708efe5ad43afb11990e21c60edcf989f3",
+      "size_bytes": 201,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub3_seed42_missing.csv",
+      "sha256": "e76773aa6fc6541fb7fd841c89ad023a8d3fdd28bf0cc9ed726a4c8ab686a294",
+      "size_bytes": 201,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub3_seed7_missing.csv",
+      "sha256": "7fa4e512f35a5169e52bae65d95426cb80e6934a73a34902fb0568aa343c4a87",
+      "size_bytes": 188,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub4_seed13_missing.csv",
+      "sha256": "25b48af5c15784157c3f8ec2810feec2aa56046e21fea450ecc2fdf9e0c1bec9",
+      "size_bytes": 199,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub4_seed42_missing.csv",
+      "sha256": "98271cd02c1685ebe6c481e38f596ab630c48589e4d9092ae16ce3c69fbea24c",
+      "size_bytes": 187,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub4_seed7_missing.csv",
+      "sha256": "b6816e0a31d494a288aa99030328c9c40541bf6d214d7f55a76f85fb04456eba",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub5_seed13_missing.csv",
+      "sha256": "6f4d5379dabebb17c357a4beabe71b533cafb5960ad8e8c6fbee398b8a26bd6f",
+      "size_bytes": 201,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub5_seed42_missing.csv",
+      "sha256": "5cea6b03b21750b89f46b33f940bab387cc274bbfb40c9af096a5500cd08bf3f",
+      "size_bytes": 189,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub5_seed7_missing.csv",
+      "sha256": "d90051c0da8a622d0abcb1483b4cd949faeddcb5c4b534171b7aeb076bb671fa",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub6_seed13_missing.csv",
+      "sha256": "c1ba48d3b0e84421d8a3231f7ade1a985d9ee9bee01ac0857dff19a6e9b3e007",
+      "size_bytes": 188,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub6_seed42_missing.csv",
+      "sha256": "b88d34ac54bcf288f1612748efcbc7e40a28fe1311eb6088c6ae126da2fd5a61",
+      "size_bytes": 188,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub6_seed7_missing.csv",
+      "sha256": "d6d2aa7cacec5fa1cd8d9314d0e19dc13af6590eb14b68de90a955a8268bb200",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub7_seed13_missing.csv",
+      "sha256": "992463cb5fbbe2191c62e2c5ec52587507142af3c5b7bcd247d757c2db233e1a",
+      "size_bytes": 201,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub7_seed42_missing.csv",
+      "sha256": "dbf02ca2ae22178a6003e9a0b0a05d527372a6786118e4ed87236ad09b477451",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub7_seed7_missing.csv",
+      "sha256": "d305ff6523d429a5f71b780b5656ff1693abc9a9fc30a15c4668f233f7ecb654",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub8_seed13_missing.csv",
+      "sha256": "3d29eedde42efd22a44059c67298874495bcb7abf3dec51c32aaa03411ba9982",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub8_seed42_missing.csv",
+      "sha256": "2bed3f014e9c0979df53aa52599bebb210228253e442d4c70fb1ef29bb495108",
+      "size_bytes": 199,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub8_seed7_missing.csv",
+      "sha256": "6600efe523b5c4677b60c241ca3ea302876f8ca298bdfc0885a2b2678bea8d9c",
+      "size_bytes": 202,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub9_seed13_missing.csv",
+      "sha256": "c7cf9da1bbf15c1880c30cb4c58963948241dd5d7ca4c604f15709fd76cbbd2d",
+      "size_bytes": 199,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub9_seed42_missing.csv",
+      "sha256": "54764d27fc5ac302be2d408830c85a5d27551079b73f8fa507ba8446aa3d2eba",
+      "size_bytes": 200,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/missing/dlat_without_reconstruction_loss_sub9_seed7_missing.csv",
+      "sha256": "f92b0ebb6b48b55e2c4b651597829e3ec5ac5e3b68a2a16789de33bebe89f3a3",
+      "size_bytes": 190,
+      "n_rows": 4,
+      "normalized_file": "data/bandpower_classification_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub1_seed13.csv",
+      "sha256": "22d6df5113fa1b3260743af8f6e2122ed2fdf9f34c52c5b051b6ef6b19c9ac90",
+      "size_bytes": 686,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub1_seed42.csv",
+      "sha256": "7e1de5c7b5e5101b9a419b1a827ba5b3550308a7c7383c5b1f09bec59adfcd4f",
+      "size_bytes": 681,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub1_seed7.csv",
+      "sha256": "c5274d5c7adb78c3832ba0246ea9a5eb88daa62a33d03eaeb672f8fd9e215513",
+      "size_bytes": 685,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub2_seed13.csv",
+      "sha256": "cd40f8f9a627e1b9fcba638953f4c226c22b54b564d1a578468001cdc531710e",
+      "size_bytes": 682,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub2_seed42.csv",
+      "sha256": "a5e4543338f6cc26e1f86b7c64d168f70fd7d6f3cf97fd068478b1b3ed9d633c",
+      "size_bytes": 684,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub2_seed7.csv",
+      "sha256": "9082e7dbc30667dd5d4d3dd9b2041858e158825a41f812e18c8fd1c943314832",
+      "size_bytes": 684,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub3_seed13.csv",
+      "sha256": "5c3f19ca56bfc0f0d1e4eea5e35e853dbad409307731b68752e67d7b325d954f",
+      "size_bytes": 688,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub3_seed42.csv",
+      "sha256": "096ac4e9fbb9d9a530341a016e3797df67383383a4f97878b319eb89639cb962",
+      "size_bytes": 686,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub3_seed7.csv",
+      "sha256": "9452f0515aba8cad1d5420d79e179786af5ad54370794aca677c2b0fc667846d",
+      "size_bytes": 686,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub4_seed13.csv",
+      "sha256": "7164241ae1e7dab053766bdfd709e6980cdc5fb270ae4397b28cd5d8e247215b",
+      "size_bytes": 681,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub4_seed42.csv",
+      "sha256": "3067f2ddaa7e4a0b43db5811d950ded49754572c46072c7a8def83af8f48d634",
+      "size_bytes": 686,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub4_seed7.csv",
+      "sha256": "4e91f01aa1abce58ffa224859b0d30a10967afa4e23054a5882b4c68796fb8b1",
+      "size_bytes": 683,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub5_seed13.csv",
+      "sha256": "0af96a1b1af3b9d5f581a6e783761777c30254c1025b926a38a448d88b2ee79f",
+      "size_bytes": 684,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub5_seed42.csv",
+      "sha256": "de39ad3fc1cb1103e6ac3bcd245600f809b7b96b6968329619f2955b70df791c",
+      "size_bytes": 664,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub5_seed7.csv",
+      "sha256": "8b99d44d91686fba6ba16bd497adb54da52058efff5a1b3d32bd9c7740a7dcc4",
+      "size_bytes": 685,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub6_seed13.csv",
+      "sha256": "7f08a694d7fecd0cf60d225b2d1418e862645709ce37c57ecc1f993c8f8e6a02",
+      "size_bytes": 687,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub6_seed42.csv",
+      "sha256": "8f77707a866a8472bd8b39e73f8ade447c510549f26a2ca653016be4f89e14bd",
+      "size_bytes": 679,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub6_seed7.csv",
+      "sha256": "941d57b25a2e0ae3d8aa310d7ef7cf00794c237fb6b248e7d0fafb4e9f58aec4",
+      "size_bytes": 668,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub7_seed13.csv",
+      "sha256": "b4c2402feea6539c6d721fd0559c3ca5462dcd6bc6f185a23fcca8d684647550",
+      "size_bytes": 686,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub7_seed42.csv",
+      "sha256": "4b49d468611e8bdae85bba5af911c3d38e16c35bb850b3b651b13bb9540fa361",
+      "size_bytes": 680,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub7_seed7.csv",
+      "sha256": "f91abd3ca19d1a0a10fddc9bfd78f75681b5bad4e13015faf419a207951255e3",
+      "size_bytes": 688,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub8_seed13.csv",
+      "sha256": "e8f3c72796182a35d3c06ad62c3bc9e26f8ff4f3a439dd84ff96cccdd1574a07",
+      "size_bytes": 684,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub8_seed42.csv",
+      "sha256": "b011d779f3c3ad2a2050994757d5dc0f32758ad68e4f47f72b82987ff726e843",
+      "size_bytes": 688,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub8_seed7.csv",
+      "sha256": "bbef0664d8dc077af4d1ca27a71010817a2c7ad12b2f036b0bfe223566312c3b",
+      "size_bytes": 668,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub9_seed13.csv",
+      "sha256": "2d861e3eccab82231476de8c836941016de0615f5d809403e2155c020b5c58ef",
+      "size_bytes": 689,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub9_seed42.csv",
+      "sha256": "18dd41fe6ce255d14e494de8c51d87d4a254eac0daea7bb72be023688e57cf1d",
+      "size_bytes": 663,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_reconstruct_bandpower_quality_sub9_seed7.csv",
+      "sha256": "5d66d0be776ebb0d9bcff3289a41274208f839d4275da10898c87ee4177f2d79",
+      "size_bytes": 658,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub1_seed13.csv",
+      "sha256": "6845b6f65a011b4c216b3611e41261b50f5d79b9c0dca27e31d8b473bfd16266",
+      "size_bytes": 689,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub1_seed42.csv",
+      "sha256": "16024c621d3564719ba91b59e4bd2f27b4848354f2307a9a20509a08d7d552c8",
+      "size_bytes": 680,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub1_seed7.csv",
+      "sha256": "cfe75823dae697e5254dc3a7f037fd7a946ac8e029026cd8091913833c87b01b",
+      "size_bytes": 690,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub2_seed13.csv",
+      "sha256": "aeb480448064da7f01d14cd81124ecc24dd3c79b405b9768e0f1dcc13312fc75",
+      "size_bytes": 694,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub2_seed42.csv",
+      "sha256": "d2719ad37584c5e60f47121e19ee98a004b22c72e0221c8325e97eb3c52957c8",
+      "size_bytes": 688,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub2_seed7.csv",
+      "sha256": "aa6027c299c7cd79ae63342d2dc2e5ee003028587a1ca774b9a85c9246b1fb8e",
+      "size_bytes": 692,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub3_seed13.csv",
+      "sha256": "18920dd8139a24f4c8df54733f5f827db365c0f4297f799524a2d74581a724fa",
+      "size_bytes": 683,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub3_seed42.csv",
+      "sha256": "82ca56f3f3b4936c2fb30c3b82fc25cc07a87b0f72c2e541fa8ee5de08086f77",
+      "size_bytes": 691,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub3_seed7.csv",
+      "sha256": "4e70466ba0334993b0de06343ccd15fbb3048029e2dbdb4b649376e2b54737f5",
+      "size_bytes": 686,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub4_seed13.csv",
+      "sha256": "8f93d31067adeb6d62d052e0ed0e4a055025ab1ae7472209e415d63794d84b3d",
+      "size_bytes": 684,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub4_seed42.csv",
+      "sha256": "bbc65c77295d60951143fbbda87d4ca5bcc0af4cd1ecfed77385474fe208e83b",
+      "size_bytes": 688,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub4_seed7.csv",
+      "sha256": "690e1ba05d411e1de8b1a8c578a3fa5a08ed7928fb72a84918200ff12577912d",
+      "size_bytes": 694,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub5_seed13.csv",
+      "sha256": "45bd8ed3bf16af51bafc43c0123fb46e863aa0c4f2072e587cfad987f102c873",
+      "size_bytes": 686,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub5_seed42.csv",
+      "sha256": "c20521cd10baebd4d3b4a2740784588af69bb0397809ce7a36c56a9673335223",
+      "size_bytes": 668,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub5_seed7.csv",
+      "sha256": "dd4726f7e6bffcacfb396cc9f3640a033a4116ce5b16502d44196818181a48fc",
+      "size_bytes": 691,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub6_seed13.csv",
+      "sha256": "788ca2cd1d7c049a75cad4dff364324caf4ae9a6f37ed5203d053045ced07edb",
+      "size_bytes": 685,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub6_seed42.csv",
+      "sha256": "c749f3b3a21a061954bbac5d499211ab6c379b88a3bd821222f6febfa1804d68",
+      "size_bytes": 692,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub6_seed7.csv",
+      "sha256": "3349211eb9fe6ffd9ebbfdfd1cc23fc40ef2ffa7f6320b9ea73d37795fb8e16f",
+      "size_bytes": 669,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub7_seed13.csv",
+      "sha256": "e29f00c43783f535c5f0aaf0048a44a8dee2fd6c04ceec9b0bd8beba57789335",
+      "size_bytes": 690,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub7_seed42.csv",
+      "sha256": "a0208b871aadada4ff2ac2aa20acaf070fa2bc0a17257a4d4d9d0e98a28dacb2",
+      "size_bytes": 687,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub7_seed7.csv",
+      "sha256": "d5d5f61c8717d22ec5a0a41e98af8aaef40b9dd51c8e5e9aa71eca6231562f0d",
+      "size_bytes": 685,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub8_seed13.csv",
+      "sha256": "b1588df7d857590ef281b8b9d8ee8fbf47573ea4845fce966e592ffb533a4c7b",
+      "size_bytes": 686,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub8_seed42.csv",
+      "sha256": "b938f58fc9118a9409f3c8d42b91dcf90e34d740cf90ac206a51aa2a94aa9a1a",
+      "size_bytes": 690,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub8_seed7.csv",
+      "sha256": "fb7141530e521dafc718293ba52bdccb07262816ab77c00d7cc5bf910fa509a3",
+      "size_bytes": 669,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub9_seed13.csv",
+      "sha256": "bc4c7cb3e4cf2a3d57178038f3a27585ce1b29513878f89e29c6c48d11f4aa0b",
+      "size_bytes": 683,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub9_seed42.csv",
+      "sha256": "74e02ed1322b189eaf3d5196707314231718b9c8a32351eb0b351fd83da47a97",
+      "size_bytes": 671,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_bandpower_results.tar.gz",
+      "member": "results_reviewer_bandpower/quality/dlat_without_reconstruction_loss_quality_sub9_seed7.csv",
+      "sha256": "02505172d56f2b05b838255f8076dfcfa257f5a3154a45ac6b608d044e9412d6",
+      "size_bytes": 669,
+      "n_rows": 3,
+      "normalized_file": "data/bandpower_quality_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub1_seed13_missing.csv",
+      "sha256": "8707f0645a10aeabf082f08bd1977be03082921c5a819aacca858fcc6f25b70d",
+      "size_bytes": 578,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub1_seed42_missing.csv",
+      "sha256": "65d6c217029c93893cd05929314891d6ffd7e71ad1b09044421312439b3ec57d",
+      "size_bytes": 593,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub1_seed7_missing.csv",
+      "sha256": "c8afe522c0720373b0ae18efe4be3d9e473d202148437e03f4a50fc0c14e31b4",
+      "size_bytes": 578,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub2_seed13_missing.csv",
+      "sha256": "4c2587882ebfaa46ef94f13659bac510d4aee02b3ffbab4c4949465e17ea5484",
+      "size_bytes": 585,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub2_seed42_missing.csv",
+      "sha256": "ade6356293ec65d3646ff001e501a838ea8e911a51f1b18f93fb664103cb4133",
+      "size_bytes": 593,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub2_seed7_missing.csv",
+      "sha256": "1d3d2cb0bf43a39cf3d035486e828231d6561e2807db349942701d64ecf0a790",
+      "size_bytes": 596,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub3_seed13_missing.csv",
+      "sha256": "071995446ff95abe30b548642cc6050556f58cc732e250b8a040a752a8aa3101",
+      "size_bytes": 581,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub3_seed42_missing.csv",
+      "sha256": "248a1ffc051593e1aceca1209a6f85b8069b8b1e4905b65c841eafa407c7a2e8",
+      "size_bytes": 591,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub3_seed7_missing.csv",
+      "sha256": "9463a0b2fd16c6f7fde903c3c45ded5c23ba97c456288e640421a91fb7c37afc",
+      "size_bytes": 585,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub4_seed13_missing.csv",
+      "sha256": "87efde24f76e77befa3d3b7193fdca374c6716e399dfbffa54e2eebd1b4704d6",
+      "size_bytes": 592,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub4_seed42_missing.csv",
+      "sha256": "4d780e87eb25adc8a4a5436e806ae365d1f81d28616f0581998b29e52563bbff",
+      "size_bytes": 594,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub4_seed7_missing.csv",
+      "sha256": "77917ea5b6c58b33d1658505d1f32e797f6deb67475a2296e5c838dd3e7afd30",
+      "size_bytes": 572,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub5_seed13_missing.csv",
+      "sha256": "ae99594887325a30c33bfeba560d13dc0be6af07123118141f8da7779ced0e64",
+      "size_bytes": 579,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub5_seed42_missing.csv",
+      "sha256": "eca353e849d408dc2075c972cd56dbfceefa5731105282de4dad6db9642957e6",
+      "size_bytes": 594,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub5_seed7_missing.csv",
+      "sha256": "72856de858377b6eff712fdbc23fcf3f3c0d45f5e6f9f2102fa0d27c6d91fbff",
+      "size_bytes": 569,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub6_seed13_missing.csv",
+      "sha256": "975bc3847dde19fccd6b0aaee6c3ce4dce1c4433d496c5ebdacd855d5c1c2d75",
+      "size_bytes": 570,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub6_seed42_missing.csv",
+      "sha256": "7b903fc386fe15a156b1c925965ecdf650d07ae1988a4a2aee9915d9a4183758",
+      "size_bytes": 569,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub6_seed7_missing.csv",
+      "sha256": "82841b88196dc010904af895eae9103f2945c710440bad34bea25eb1fe94f0d0",
+      "size_bytes": 578,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub7_seed13_missing.csv",
+      "sha256": "68a14116eed90a7e234891062a76468fdc50de51662c628f31da94370bdf7432",
+      "size_bytes": 568,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub7_seed42_missing.csv",
+      "sha256": "d02ba9f906623fc1b6b204fdcb6a3b1caa20ef2455ea9770c5202831c2e182c0",
+      "size_bytes": 571,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub7_seed7_missing.csv",
+      "sha256": "cfb9434537e919044effbe3c79a6ed571cd50034b481b0dd2d08bbfac37d9e59",
+      "size_bytes": 595,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub8_seed13_missing.csv",
+      "sha256": "7f5035276aebff1b12861d75eceb56f35385614b6d05e15b2052a3c32c0ff220",
+      "size_bytes": 578,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub8_seed42_missing.csv",
+      "sha256": "4611bd6a511a12fcd0e0408cba39911ee639157f2dd53f1c6c307c336d4f42b9",
+      "size_bytes": 572,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub8_seed7_missing.csv",
+      "sha256": "6cd90ccf719ca8b0523b7510e7f6878a11d878f323a435a76dd788e649db318e",
+      "size_bytes": 580,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub9_seed13_missing.csv",
+      "sha256": "a85e371c634920e92ac60dfd1b5fc079015ff895821e267299a7c8906d0d6769",
+      "size_bytes": 577,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub9_seed42_missing.csv",
+      "sha256": "a4ec01593e0a8a3ecff4c6594eb0e463dc4de1bcce5516840b509f42d876a778",
+      "size_bytes": 577,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub9_seed7_missing.csv",
+      "sha256": "e7cf1ba539744751252257430c9dc5f0974af50103c9f8df4a71cf688f7356ac",
+      "size_bytes": 557,
+      "n_rows": 3,
+      "normalized_file": "data/regional_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub1_seed13_missing.csv",
+      "sha256": "d23f3714dc62a0f35fee5c061fdf339ed4a2800cd59e8c002164bb600623aad5",
+      "size_bytes": 597,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub1_seed42_missing.csv",
+      "sha256": "8e10b044c3a4c9f380dee978220ffa93bfd711d03b0a6fa928c2efb2e7c36457",
+      "size_bytes": 624,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub1_seed7_missing.csv",
+      "sha256": "4d077e0e18fb7d1c17623f8088a0fd07badb5717c6dc78414c36173eb4233213",
+      "size_bytes": 623,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub2_seed13_missing.csv",
+      "sha256": "c2b64a679befb1fc2385d4d3520e9a490a77c0f1a2927e9260ee7afe04fb50c9",
+      "size_bytes": 626,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub2_seed42_missing.csv",
+      "sha256": "1d77b5286a60b0852cee91f41c78c25a78f0651cd7a28255468609cb32706526",
+      "size_bytes": 625,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub2_seed7_missing.csv",
+      "sha256": "33fb4c745f6136d8f279542764245a6a32cde4d578d72d1f219145fa793c7a0c",
+      "size_bytes": 612,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub3_seed13_missing.csv",
+      "sha256": "5c2b12d88f4c6587a1ee65d84316c2083ba7cf2a0a1c423fbfe307f316aa868c",
+      "size_bytes": 580,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub3_seed42_missing.csv",
+      "sha256": "30f6c0dc03d2d00251d031f97a1c55fd4f3378a2928139f4e3af88df4902d78c",
+      "size_bytes": 576,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub3_seed7_missing.csv",
+      "sha256": "fc4f758a56cf40857de8e6d148b71db24978f851661b66fb84d3fa1a9e546cec",
+      "size_bytes": 600,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub4_seed13_missing.csv",
+      "sha256": "74ee099b2be219288cf35418be6ddf2db19a380c4f2fff81615afd50597a4ebf",
+      "size_bytes": 613,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub4_seed42_missing.csv",
+      "sha256": "feb97c9d5ef22c78b54c810f612b2cf24e84b166edbf76bebfb50463c626360f",
+      "size_bytes": 605,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub4_seed7_missing.csv",
+      "sha256": "d510002ec9f69d4748a3fc7488e7b06549b64853557e6a60ca688ce1197448de",
+      "size_bytes": 593,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub5_seed13_missing.csv",
+      "sha256": "640e680de1cb7883c747d966a5a6b67c22b7cf4665aa8b9c7d459dcc2cd98643",
+      "size_bytes": 610,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub5_seed42_missing.csv",
+      "sha256": "09f71212dcfdacc7af4bda61cd1926e4ccd648e0351766cc7913180719951ebe",
+      "size_bytes": 602,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub5_seed7_missing.csv",
+      "sha256": "fc5383cea0a3a8bbe1373a684798c710021e6e96c85ce9f8565af9a5acda812d",
+      "size_bytes": 613,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub6_seed13_missing.csv",
+      "sha256": "7da5836e66a1cfef4ab566eaede6b4b0a9560af0e859746a8927a295ca30d4a8",
+      "size_bytes": 580,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub6_seed42_missing.csv",
+      "sha256": "52a9df271517d255b22aeed46866abb480972a6e1d6e146b7b0b3b3eac002a2a",
+      "size_bytes": 598,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub6_seed7_missing.csv",
+      "sha256": "ad79e37141b1d13a89832b6a41322f36bc5abd0909450d3602cf8a5075797e23",
+      "size_bytes": 609,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub7_seed13_missing.csv",
+      "sha256": "1c82b42ead1845794ae1085753012218c47047494d1cbae0167bb70a402d6592",
+      "size_bytes": 607,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub7_seed42_missing.csv",
+      "sha256": "0cc22b3bd4759c97f54d5600d59e871ca6b830e4ededa8c9932f1079122ad319",
+      "size_bytes": 591,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub7_seed7_missing.csv",
+      "sha256": "18fc04e174473411b656323dd383c536e9094af8ed85e8f51f95a167843f69b3",
+      "size_bytes": 588,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub8_seed13_missing.csv",
+      "sha256": "59ebb7abb053b500c041c471a75478a83a95dcb6b41d4f69a8a5800435496840",
+      "size_bytes": 619,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub8_seed42_missing.csv",
+      "sha256": "2067e223a7f0e62c7208ac367d04fbbd0b1e2fcea6aceb47998417c70fa5490d",
+      "size_bytes": 592,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub8_seed7_missing.csv",
+      "sha256": "e28bde9daa16cc80358c393fcc523cfa0547181363c08cd3be6ea802a382e8ab",
+      "size_bytes": 613,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub9_seed13_missing.csv",
+      "sha256": "8c31f5528b81f8f63c0fd416c0a91cfc6ffc80c00d08dc855f87067e9602e238",
+      "size_bytes": 604,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub9_seed42_missing.csv",
+      "sha256": "f59d18e43e3188fb82c242c35b6fc77101a6d47e013b30319114411c04ed2449",
+      "size_bytes": 607,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub9_seed7_missing.csv",
+      "sha256": "579a99d4a5f683e51f2894ba995b144727c1f1eac6a5246028f7e13c646c5e15",
+      "size_bytes": 599,
+      "n_rows": 3,
+      "normalized_file": "data/bnci004_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub1_seed13_missing.csv",
+      "sha256": "4519c7d3dabc3d01412f69548d5e09e7afba2f7acb650b2b3abe9de17e9089ae",
+      "size_bytes": 678,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub1_seed42_missing.csv",
+      "sha256": "de9785130c07c3958a7590f0c6a90eae8fd9c3befb9ebc41481804cada4f3454",
+      "size_bytes": 667,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub1_seed7_missing.csv",
+      "sha256": "4b64fce20338d685f9e262e5f4514b9aab149b3f00b110e8df72181f202e426d",
+      "size_bytes": 692,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub2_seed13_missing.csv",
+      "sha256": "68baa2ace82be53b320326cd5fb87ad177f5dd4c1314be74f3c40c560e6c4a33",
+      "size_bytes": 629,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub2_seed42_missing.csv",
+      "sha256": "d7390360de921bdacebb4b3ba59325a94d4daf6c6ded4a99f3b6712fd07fa90a",
+      "size_bytes": 691,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub2_seed7_missing.csv",
+      "sha256": "ef6a355f85895115aef1ea2a2614d77ef165a6d3427ccaecb1511c1ded6f9f98",
+      "size_bytes": 690,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub3_seed13_missing.csv",
+      "sha256": "31eb3ccdef31a1abd19a0f32d9e2906ecd7d1982717c7a5dd295c1442f8c6a82",
+      "size_bytes": 669,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub3_seed42_missing.csv",
+      "sha256": "09d219618d916fc5776b4245bf7c189a197932a8c4cc1ace7f52edd1d453e05f",
+      "size_bytes": 678,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub3_seed7_missing.csv",
+      "sha256": "8b3f07e33d87292e2ebce62097ae39c8a57da831f645793d66ad56f4416f91ff",
+      "size_bytes": 691,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub4_seed13_missing.csv",
+      "sha256": "1a4232a06f4c94d0d6e11b9e8af87bacddecff884b8fb7285d6ece11d54cc052",
+      "size_bytes": 681,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub4_seed42_missing.csv",
+      "sha256": "d0c4ac26ec81a8babc67c57d053761eef55a4a7ef4220c3dcec482d873d6d31a",
+      "size_bytes": 669,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub4_seed7_missing.csv",
+      "sha256": "9cd43c65020dd32468bc122b9207e35aa2ff18123a9b2ce9852f607ec13ff2c6",
+      "size_bytes": 677,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub5_seed13_missing.csv",
+      "sha256": "a67b8c86769c46eeca1b2299e371796191efb504e611d5774da5c497774e2268",
+      "size_bytes": 692,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub5_seed42_missing.csv",
+      "sha256": "ac5ec102ee2ad9cf605841f9b6d1c666d6d96ce18e77ac311939c2ad9256dcb6",
+      "size_bytes": 665,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub5_seed7_missing.csv",
+      "sha256": "ded2634d2c1c4734e82eedc9d3eeba96f4f7be510ef209b9eb105ca3afeb5016",
+      "size_bytes": 679,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub6_seed13_missing.csv",
+      "sha256": "bf7bf2d36f98adbd3665a8a55cc7fddb657d91207d34eb9e875d4597a9bc4f69",
+      "size_bytes": 655,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub6_seed42_missing.csv",
+      "sha256": "bb2e7d2aaeb03aaa54e9162cdae32d1bcf64e787e85aa93ff05672bb0ff54cfd",
+      "size_bytes": 677,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub6_seed7_missing.csv",
+      "sha256": "2715f4da8ca8e646f9eb4c9b1033c7dbc175c6e9567bfec1a403ed1633fd4799",
+      "size_bytes": 690,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub7_seed13_missing.csv",
+      "sha256": "1ec48d4d1b5df4056b9bd012bf1fa1f19eb2aaddbc9caa73dc2439d237a7723d",
+      "size_bytes": 690,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub7_seed42_missing.csv",
+      "sha256": "1df914d39d93df7fbd7a37d3225fef87580056db68195c55f30081731aedbca1",
+      "size_bytes": 686,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub7_seed7_missing.csv",
+      "sha256": "e4499802664e75372c9f4f1eba525d527ec99e2f9ced75098c4c81e717508b65",
+      "size_bytes": 691,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub8_seed13_missing.csv",
+      "sha256": "bcdbbfaa25594d0a9ba9392bc281a9a8692e89ea5de6cc3e8b1a7b012614afc1",
+      "size_bytes": 686,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub8_seed42_missing.csv",
+      "sha256": "6a3cf307635efcab1e6390ae2c79fa1ee53ea612bcddabf78d25d9d3e0f31ce5",
+      "size_bytes": 692,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub8_seed7_missing.csv",
+      "sha256": "eb6c84ec93698c765ee8ce3420687729b70afd099214c35e249da603da52d156",
+      "size_bytes": 694,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub9_seed13_missing.csv",
+      "sha256": "053f33ce66570a50c50a1890970b25dd35aa04f924fd7e8bd30b617d284b1e0b",
+      "size_bytes": 694,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub9_seed42_missing.csv",
+      "sha256": "41c84703c830c49e7c3d8b81be05392967c62748fd3ea8eef8a0ba00120dc811",
+      "size_bytes": 679,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub9_seed7_missing.csv",
+      "sha256": "530d571454958d263d20407ebee5d841514a6cef6cd1fc6168d47b813215d7bf",
+      "size_bytes": 680,
+      "n_rows": 4,
+      "normalized_file": "data/interpolation_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub10_seed13_missing.csv",
+      "sha256": "337d07b3812f6b42c35b11c83e3be470add9fa9d6c9ee905e4b0800c1d57cab7",
+      "size_bytes": 731,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub10_seed42_missing.csv",
+      "sha256": "97c39f8510dc7cf5f2835b66415705a76f5da82310dc871fe5198aaca175a12d",
+      "size_bytes": 759,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub10_seed7_missing.csv",
+      "sha256": "9fd58345b92bc37b37f5d82e627a0e64de6f054109dbbcd9a0bf2acc88a5eb43",
+      "size_bytes": 740,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub11_seed13_missing.csv",
+      "sha256": "eb30f0a66fa4ede2f1df9c5d0d84572eecad2ed4184c4097a435cbb18a66fdab",
+      "size_bytes": 746,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub11_seed42_missing.csv",
+      "sha256": "6b1e9aa1f1e9517109b148c3f131fecaab7e9df8d2f5f5df96359e5190f2c7a4",
+      "size_bytes": 743,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub11_seed7_missing.csv",
+      "sha256": "e0ce0bd714b1d07fa40187d1fcd03a4c0644cc4305bf3688c785448c7b6f61f1",
+      "size_bytes": 740,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub12_seed13_missing.csv",
+      "sha256": "ded7f43b09f36115a84686c826f90ab38c2c4bf6d609344eee0d5be3157dcdfe",
+      "size_bytes": 742,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub12_seed42_missing.csv",
+      "sha256": "732b6d7aebfd7937eaad1357b5960fefb67e29f1fda50bfe76ff66968879c84b",
+      "size_bytes": 739,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub12_seed7_missing.csv",
+      "sha256": "c38248f119e1d40124e02565a07583a79b1292e92bd936360315f2ee0b9c4ae4",
+      "size_bytes": 725,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub1_seed13_missing.csv",
+      "sha256": "513a7254de93d6b6d96376690b96166c1114bbd086fb78513d0ab88428c63045",
+      "size_bytes": 737,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub1_seed42_missing.csv",
+      "sha256": "48d09a81d76ea6ad06dcfefb8b361a14c381a42c3cc3066ca7e86ed85e72df68",
+      "size_bytes": 754,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub1_seed7_missing.csv",
+      "sha256": "bbd504b50f37cfbbc8f6b0089df999d56452135726d6c6bbd6e1b20aed0345c6",
+      "size_bytes": 700,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub2_seed13_missing.csv",
+      "sha256": "9521cc4ac3d7bc1c7e85b7df47093372d363abe3fc719429064ded83fdf06265",
+      "size_bytes": 724,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub2_seed42_missing.csv",
+      "sha256": "18b042f803c6f3fb8fcc48e7675177267b514af1afa57261a21e002f1b741c11",
+      "size_bytes": 734,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub2_seed7_missing.csv",
+      "sha256": "75f8657f3d00427464356ccb59683df0ec34667cffa4253c60c265d011870eba",
+      "size_bytes": 742,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub3_seed13_missing.csv",
+      "sha256": "871b7e1029977355159912dc1f65d744b7f01ea6b73c7c9fbb817a23cb9e49ac",
+      "size_bytes": 744,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub3_seed42_missing.csv",
+      "sha256": "221ce8e471e48a5763a24eefefa5f4d48310d7d6b2fccc05b1a75fb09b003fb6",
+      "size_bytes": 741,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub3_seed7_missing.csv",
+      "sha256": "67ac73a796f86b8e9cd71bbe928918144c2c761bbedb502f0cd2e66c0c0dbe7c",
+      "size_bytes": 740,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub4_seed13_missing.csv",
+      "sha256": "e606f8086e789828faec7cb4118caa1279497b5a7b467ef2f1a9e3e062c8f1c7",
+      "size_bytes": 729,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub4_seed42_missing.csv",
+      "sha256": "cdc290044d44e68bbab559ef89378f981f8a0c52954428d5802c1783bd0b7610",
+      "size_bytes": 741,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub4_seed7_missing.csv",
+      "sha256": "fb359e4fd8b484c17469ff07b32839788b57b67b8e20740c2272da4afc94eec2",
+      "size_bytes": 696,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub5_seed13_missing.csv",
+      "sha256": "07affe57fee2955a15ebf1877ee25899acd06c959598815cb54d35588811230b",
+      "size_bytes": 757,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub5_seed42_missing.csv",
+      "sha256": "3d1c6ea999b1976750b75ffea84739516313b789ab56c877b17fb43183fe2f60",
+      "size_bytes": 747,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub5_seed7_missing.csv",
+      "sha256": "327a531270e3f303d6405192956f0a301db1f6e3a7f4188ab448d767914437f0",
+      "size_bytes": 738,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub6_seed13_missing.csv",
+      "sha256": "9cd829213ee20f8dd361c734f876ad9881766f908855a8c030a6247121d67472",
+      "size_bytes": 710,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub6_seed42_missing.csv",
+      "sha256": "061948f446938f4b439039e490b3191ff4998d7e411737199e6d57d51a9ed9b7",
+      "size_bytes": 721,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub6_seed7_missing.csv",
+      "sha256": "b1891e11eeed0fc80e1dc295da091d939612582b2d84d381589c290cfcc78a9a",
+      "size_bytes": 733,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub7_seed13_missing.csv",
+      "sha256": "c6d2de7e6c8c39ca659460859863e16d73282d1cb286af467dbd7a2d53985244",
+      "size_bytes": 735,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub7_seed42_missing.csv",
+      "sha256": "b5f898e8e2d68b5ec412ef05dc4b401647df0c87d5a97f42379141143ea3af9c",
+      "size_bytes": 737,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub7_seed7_missing.csv",
+      "sha256": "a1c1203b1ee4c74f39b20a6e1f2e1de6da57f955ce81b40f1c3fdb1d52a379b5",
+      "size_bytes": 750,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub8_seed13_missing.csv",
+      "sha256": "0091b562a9115ab2d43d4506410d98a55c20d1c450f74ba6313adab80449e4cb",
+      "size_bytes": 738,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub8_seed42_missing.csv",
+      "sha256": "c4e2b3a1e22985f3cb3c7d57ef3bcffe6f2b20913779a26df0bc05f871e0acda",
+      "size_bytes": 724,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub8_seed7_missing.csv",
+      "sha256": "334967c36d69f4dd1b8fe1138fb1d6ab6feb9109a4922f3f5b4f72b3c61ab2fa",
+      "size_bytes": 757,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub9_seed13_missing.csv",
+      "sha256": "cb113cfb0ad5412cc73121d16e643d73c14430dcb317164c747ba457334b8e52",
+      "size_bytes": 680,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub9_seed42_missing.csv",
+      "sha256": "cde9a998b4a1e8f0146136d7733536816957f912c51dfe251d4149a9c630e516",
+      "size_bytes": 743,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub9_seed7_missing.csv",
+      "sha256": "fa5167da7eb8eeab5baae65cbb026322cbdeff6fb40becc0f52fd3caa534bc1a",
+      "size_bytes": 719,
+      "n_rows": 4,
+      "normalized_file": "data/physionet_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub1_seed13_missing.csv",
+      "sha256": "e94afd7dc4b4987f8f5a9ba35911ad5beaf9584c9dfbc41daa14d151e89ff91d",
+      "size_bytes": 1528,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub1_seed42_missing.csv",
+      "sha256": "3aa2f3b188efb04b673fcc9e24622108494ceeea55f219ff573e66952bcf90e5",
+      "size_bytes": 1525,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub1_seed7_missing.csv",
+      "sha256": "43fbbcacc3b68714626fdc1308ba87e93c262eeb6856f7ffb9fc2c26936d4abe",
+      "size_bytes": 1555,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub2_seed13_missing.csv",
+      "sha256": "5b966b1f658ba5c2ea8fefc80a116744674d63456ea67419f4c72f56fbab28cb",
+      "size_bytes": 1494,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub2_seed42_missing.csv",
+      "sha256": "751894f3b84870f8db13dcf4315d8aaea17b7c0483a3fef5eccdc8e315f9bcfd",
+      "size_bytes": 1548,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub2_seed7_missing.csv",
+      "sha256": "763c442545aae53453a61fed198b477937f66b6b21f11c37728c75987dc35208",
+      "size_bytes": 1529,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub3_seed13_missing.csv",
+      "sha256": "c6196bd084548d96e55d60fea7a19ed2e028925f880600e999c45f3119d3f1ad",
+      "size_bytes": 1532,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub3_seed42_missing.csv",
+      "sha256": "a6ad3bd6244aaa50271877a24f6e8f0288232c2c9f563631dccf8d72cfcbb59d",
+      "size_bytes": 1500,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub3_seed7_missing.csv",
+      "sha256": "230383325140d0e407de22a9d511d0a35174834d21fdcbc3a92954a295ea5a6b",
+      "size_bytes": 1552,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub4_seed13_missing.csv",
+      "sha256": "f375d62ef218ee92c92b9690bf5a4458beb2f741fe9b0ea1fb9ee373fa04cdbc",
+      "size_bytes": 1510,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub4_seed42_missing.csv",
+      "sha256": "f7100459b2bb4114b7473798fef3f00511cc469bcd4c60f8f9064ba702033b9b",
+      "size_bytes": 1522,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub4_seed7_missing.csv",
+      "sha256": "9c18d31cb4dc8714dae09ce26d3e6e964ecbdb369b0fb240f946b465a26dfbce",
+      "size_bytes": 1518,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub5_seed13_missing.csv",
+      "sha256": "d69aa93f47e0c2670cca5a6d3c5d7e8222c3df23a14898aa5dd8c91c655231e0",
+      "size_bytes": 1555,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub5_seed42_missing.csv",
+      "sha256": "48d57e2b87ef86c1d1b5723b7911d210fee5dcc8e108c4c40434c6021491a158",
+      "size_bytes": 1530,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub5_seed7_missing.csv",
+      "sha256": "4dd9f8180716eefaf93b085da07a1606f0769325e4d31138fdd35c80215a60d6",
+      "size_bytes": 1519,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub6_seed13_missing.csv",
+      "sha256": "65715691b3526826bec164ee5e52ecdc42dae36db0c07bc23f064b1ecf1d5424",
+      "size_bytes": 1511,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub6_seed42_missing.csv",
+      "sha256": "69563815301b6e701af618a0d791d4fcfa4f24bb542fa87e34cb4efb5a058a6a",
+      "size_bytes": 1533,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub6_seed7_missing.csv",
+      "sha256": "7ebb2e1139c17473ba4a4abf1fc314d53c729910a10bedeae88693f4751bcad3",
+      "size_bytes": 1538,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub7_seed13_missing.csv",
+      "sha256": "347d6cbc6893b620caf0c4bf7e7d8fefa1ca018396e8c533e7eb6c5e73d58c8a",
+      "size_bytes": 1523,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub7_seed42_missing.csv",
+      "sha256": "2a6db8063a4fc102e718b5f78c2e5847f1108224c08117778ff6d52ff8239fca",
+      "size_bytes": 1498,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub7_seed7_missing.csv",
+      "sha256": "ba4af9b01315d6a9ef17178f4aa51630f97f379ea615f893d82262e85e3a40f6",
+      "size_bytes": 1538,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub8_seed13_missing.csv",
+      "sha256": "10e70a4f716f4ad3fc67e7708cb16857794df814a294084645d1e506a321b983",
+      "size_bytes": 1519,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub8_seed42_missing.csv",
+      "sha256": "34b7ba3bf79c05b8b6a24b3aa3d7af0ec42d36fd213c43dbc4850ee8745dd5b9",
+      "size_bytes": 1526,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub8_seed7_missing.csv",
+      "sha256": "6cea25bd4868e4e64abac1fc81596bb8a4172c7288cb1fe02bc9f889bafc3036",
+      "size_bytes": 1513,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub9_seed13_missing.csv",
+      "sha256": "57ee13e1c2743c1c45c694479e520b6b1b85718005c6ee6bec23a75af03d7c49",
+      "size_bytes": 1533,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub9_seed42_missing.csv",
+      "sha256": "c902f0707355fa3374d905446ec439f9769bfd3f92d0393d9bae39c402011082",
+      "size_bytes": 1504,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub9_seed7_missing.csv",
+      "sha256": "db98cd26efcf5cbf720d85eafc0f1b7112647a377fce7511199aae525d8e8e5a",
+      "size_bytes": 1539,
+      "n_rows": 4,
+      "normalized_file": "data/routing_runs.csv"
+    }
+  ],
+  "normalized_data": [
+    {
+      "file": "data/bandpower_classification_runs.csv",
+      "sha256": "f6c02596e1ac8133e43a7d16098d58b6237cfe7c006d5b95ad46388cc04e7a88",
+      "size_bytes": 47936,
+      "n_rows": 216,
+      "n_subjects": 9,
+      "seeds": [
+        7,
+        13,
+        42
+      ]
+    },
+    {
+      "file": "data/bandpower_quality_runs.csv",
+      "sha256": "571bd2635593c2d3b05e0daf373402d6e0f26daa41dca341c35c2631db440cd4",
+      "size_bytes": 58253,
+      "n_rows": 162,
+      "n_subjects": 9,
+      "seeds": [
+        7,
+        13,
+        42
+      ]
+    },
+    {
+      "file": "data/bnci004_runs.csv",
+      "sha256": "b12344641f04d2ed3d83fa6f2c6cbad3f693da773170d35d7367aede0f23e9cb",
+      "size_bytes": 24640,
+      "n_rows": 81,
+      "n_subjects": 9,
+      "seeds": [
+        7,
+        13,
+        42
+      ]
+    },
+    {
+      "file": "data/interpolation_runs.csv",
+      "sha256": "e793a3c140e8dee90a275a87234c14f54df88f895ab48b6376c7d0b9b03b21ae",
+      "size_bytes": 31711,
+      "n_rows": 108,
+      "n_subjects": 9,
+      "seeds": [
+        7,
+        13,
+        42
+      ]
+    },
+    {
+      "file": "data/physionet_runs.csv",
+      "sha256": "654cf3a32395e8b1a7aad3ee76757c4229d2185910fc443b1c77b8edacc6b729",
+      "size_bytes": 47364,
+      "n_rows": 144,
+      "n_subjects": 12,
+      "seeds": [
+        7,
+        13,
+        42
+      ]
+    },
+    {
+      "file": "data/regional_runs.csv",
+      "sha256": "5d27c4e2dd05abd4cd92301812b3a04d4d3945b3daa3e6ac459bc797d1da1307",
+      "size_bytes": 25383,
+      "n_rows": 81,
+      "n_subjects": 9,
+      "seeds": [
+        7,
+        13,
+        42
+      ]
+    },
+    {
+      "file": "data/routing_runs.csv",
+      "sha256": "d3d7ceed9a317abb34905faddde87e6b94fa4ecca690b62f14dae46444418754",
+      "size_bytes": 50109,
+      "n_rows": 108,
+      "n_subjects": 9,
+      "seeds": [
+        7,
+        13,
+        42
+      ]
+    }
+  ],
+  "statistics": {
+    "inference_unit": "subject",
+    "seed_aggregation": "arithmetic mean before between-subject statistics",
+    "subject_sd": "sample standard deviation (ddof=1)",
+    "difference": "target minus reference, computed before rounding",
+    "test": "exact two-sided paired sign-flip test over all subject sign assignments",
+    "test_statistic": "absolute arithmetic mean of subject-level paired differences",
+    "tie_tolerance": 1e-07,
+    "tie_tolerance_units": "original metric units; accuracy uses proportions, not percentages",
+    "multiplicity": "Holm within each comparison or quality metric over its individual missingness rates",
+    "aggregate_comparisons": "unadjusted exploratory equal-weight averages of the included rate means"
+  },
+  "metadata_source_members": [
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "physionet_mi_manifest.json",
+      "sha256": "6ebdfc4b7e445559fd4547be190496aac93f2d16339b2f69ba1b3303cff646be",
+      "size_bytes": 16573,
+      "metadata_file": "metadata/physionet_mi_manifest.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub1_seed13_gate.json",
+      "sha256": "9a61e17ff4584ec87ca7ae8fd70516490e9bfb1c009f1ad65ae984e2d9f28de6",
+      "size_bytes": 1400,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub1_seed42_gate.json",
+      "sha256": "5aa7523e733473f90714c2e3c134ac287b718616e7f94554ed57405056aa4b9d",
+      "size_bytes": 1397,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub1_seed7_gate.json",
+      "sha256": "15297bde1fbc592757858e5afd4bd07ab439fef3ee5a63fc3579c4c56ff68a91",
+      "size_bytes": 1400,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub2_seed13_gate.json",
+      "sha256": "53f3eaca8614c51e137cbe277c1093e52598ed51f6fad21788abedc0878dd39e",
+      "size_bytes": 1395,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub2_seed42_gate.json",
+      "sha256": "5f25595c03428b5e517a29674c583f4acb1549f2b02d13a978f38b309ba2fd0e",
+      "size_bytes": 1397,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub2_seed7_gate.json",
+      "sha256": "2af12ae980ae9ec085306c0baa5c57216770d9487d1706a1ce31c650e2e869f9",
+      "size_bytes": 1391,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub3_seed13_gate.json",
+      "sha256": "f9137ad7552806103ee4e061fd21260207e54e2c37ba1bcaf5d3859c91a6ce11",
+      "size_bytes": 1400,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub3_seed42_gate.json",
+      "sha256": "c3e8f762916af19d3c40e6f0b4f80b0925cbb0ea8610c2c56ac6e8516eaa1e25",
+      "size_bytes": 1398,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub3_seed7_gate.json",
+      "sha256": "3a429977143472fa70ec0998907eca85ab89b61ffc27e1989dd11111b2d3c5a1",
+      "size_bytes": 1396,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub4_seed13_gate.json",
+      "sha256": "db793b08cf0591343517fee5eda40311fe9ccfe1dc092eeafaf152ff581e26e6",
+      "size_bytes": 1396,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub4_seed42_gate.json",
+      "sha256": "41611991880c1215670265682c81b1bdaecdbd070f8679fbc3ce79ab64ba6f75",
+      "size_bytes": 1398,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub4_seed7_gate.json",
+      "sha256": "c7ee34b8b00bf84594aa73b6339eb3e4911f76c2f63f12ebe156c498631429ca",
+      "size_bytes": 1395,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub5_seed13_gate.json",
+      "sha256": "65e3dd202773f8d57eda4124de6c3b3403abec00d37809165e5683fd84a49d20",
+      "size_bytes": 1400,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub5_seed42_gate.json",
+      "sha256": "f0af23d99162ac66892e6c30e96bec1c715d8661cc2319e83d293cce20fde68c",
+      "size_bytes": 1397,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub5_seed7_gate.json",
+      "sha256": "70fab5c757df32aa614bfccd5ce86b4ab6576270f17dab9aa3ea813a2338af49",
+      "size_bytes": 1392,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub6_seed13_gate.json",
+      "sha256": "9af205b7a2dfb19c60993314b95c6ed387fd83e8316592d8890ed53e0481fe16",
+      "size_bytes": 1398,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub6_seed42_gate.json",
+      "sha256": "49587e6442d57dee9b22750505e033275c8d6c52a602bac67bfa56e0cc32a420",
+      "size_bytes": 1397,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub6_seed7_gate.json",
+      "sha256": "7acb5ab2d79bb12ae6e14f1013e54efc20fd69735e2520958f023cd63b05193e",
+      "size_bytes": 1394,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub7_seed13_gate.json",
+      "sha256": "2139907ed726dc568552ae493d6d09d58a5846cb0b585c65c7a98deb0c3da0bd",
+      "size_bytes": 1394,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub7_seed42_gate.json",
+      "sha256": "859b426190620dc6cee60a6a320bbe2a73c58906d87072b5dcdb1e73ce31f8fe",
+      "size_bytes": 1398,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub7_seed7_gate.json",
+      "sha256": "ce5122f75f83bef65a682d2ec2c666e34317000e647d6df18fdadf4996322caf",
+      "size_bytes": 1396,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub8_seed13_gate.json",
+      "sha256": "c2483df59959fac5145df5830b21ccc36bf0e7b8d037ee5f20fa0c7589cfd8c0",
+      "size_bytes": 1395,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub8_seed42_gate.json",
+      "sha256": "7ca813170f3393ce8c4131f1a5d94e025ee9093f88b50268f921911a85d36a3d",
+      "size_bytes": 1400,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub8_seed7_gate.json",
+      "sha256": "8d37695bfe49344b3ff7d8ca263ea6cb13fe45c35e6fc755a1303458828d48dd",
+      "size_bytes": 1396,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub9_seed13_gate.json",
+      "sha256": "f2f1862c00490360b90ee54398c9bb2880a16fc604d0a2d6a963fb90ff24e17d",
+      "size_bytes": 1399,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub9_seed42_gate.json",
+      "sha256": "31a07808480a44fea5b5b9cdfb50092271a5a689020f47bb65b93ede85797bbf",
+      "size_bytes": 1400,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "reviewer_routing_results.tar.gz",
+      "member": "results_reviewer_routing/routing_comparison/router_routing_comparison_sub9_seed7_gate.json",
+      "sha256": "4ef9837a67175ec46a403b743bffa3ea78212e27fd56eb5af8a4cca54d3e866b",
+      "size_bytes": 1394,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub1_seed13_gate.json",
+      "sha256": "4f459618a7af7ec9d5d53e0439d75218f2a29109bfba9e5ad214216c96839766",
+      "size_bytes": 1277,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub1_seed42_gate.json",
+      "sha256": "2cd47c253ddc09a75a47d3642b7e44d0b5c3c7d7f0f00aec51db1277c1b186ae",
+      "size_bytes": 1278,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub1_seed7_gate.json",
+      "sha256": "a66f5bea5f60af1f6364943bab148200847bd81eeefe714cf1b603f7d8d831e6",
+      "size_bytes": 1274,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub2_seed13_gate.json",
+      "sha256": "9307358b9b35f45ae40e1221813928667135c2d1fda471192c2634d6bef9f21b",
+      "size_bytes": 1278,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub2_seed42_gate.json",
+      "sha256": "3bfb7ee636d9f26a8d3333ae2e9455711b5e1332b0b9af755b0b18269927cb40",
+      "size_bytes": 1279,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub2_seed7_gate.json",
+      "sha256": "98382f8ac4d309e048176dc85ba4b76e5f9947c7f10a5b342f10396fe3519e63",
+      "size_bytes": 1276,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub3_seed13_gate.json",
+      "sha256": "e6d8d2e9edcd7fe6ff9c2a0810ba7c4fd72c8d18b103911aab13617d133d47c6",
+      "size_bytes": 1280,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub3_seed42_gate.json",
+      "sha256": "4e14a8c33e1057ee12eaa3f6e82090c85d30ae87be963c65678f268cb0ef1071",
+      "size_bytes": 1279,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub3_seed7_gate.json",
+      "sha256": "f9cb763f76c69a68a1e730ac1589ea3cbe4fc00fc9377e5d4c53cb84bf509ac0",
+      "size_bytes": 1275,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub4_seed13_gate.json",
+      "sha256": "ddc73b8b7243382b91e71c8f2d52cb91a61cab438c72a779805e3ef034978f3d",
+      "size_bytes": 1277,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub4_seed42_gate.json",
+      "sha256": "c74268eaf091367cf565f60b9f381ebd22639d16b2f27b6e579ef8072fda3c20",
+      "size_bytes": 1278,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub4_seed7_gate.json",
+      "sha256": "b309fbdffc19c46ebac2104f7228da075e8b18bbe38530b6af57635d01a098cc",
+      "size_bytes": 1275,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub5_seed13_gate.json",
+      "sha256": "88bcdfac1178fc9a170cc5691fb3bb0da3b2a54d232941f7d9aec5b4d85629fa",
+      "size_bytes": 1278,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub5_seed42_gate.json",
+      "sha256": "a07afd54d117b00860a7650cd07982a20595a7b62d6f505d490f6bb352185470",
+      "size_bytes": 1278,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub5_seed7_gate.json",
+      "sha256": "fc78e33f245539e0af9f185849246826b7df380a4e899d2c6ffd4b3e9014aade",
+      "size_bytes": 1274,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub6_seed13_gate.json",
+      "sha256": "af2ff7ee86b07647abd5dbfc6a3a5921df7311e4270164c3abd50bc5754be6ea",
+      "size_bytes": 1281,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub6_seed42_gate.json",
+      "sha256": "1cf704255f2e8397a0b6b8396a87e163d1819c7aea862b7eaa7e54d5eb3bb212",
+      "size_bytes": 1280,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub6_seed7_gate.json",
+      "sha256": "48edbe07a950601259ecc8345131f37f445c14a24a269c8abae17da5811aaa26",
+      "size_bytes": 1274,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub7_seed13_gate.json",
+      "sha256": "b6336b3bfbdbb0bff4b90aa3da93e215273e503e4fc413e36ed2fb9a72878517",
+      "size_bytes": 1278,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub7_seed42_gate.json",
+      "sha256": "9353312593eea91ab6e1e9bbefb0f0a54b9553a9754e26647ab5db655b0b95dc",
+      "size_bytes": 1280,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub7_seed7_gate.json",
+      "sha256": "ea08c51affc7c930fc0dc6dba5fc950dd17f315fdbdc9e33c93246ceaf6725a3",
+      "size_bytes": 1277,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub8_seed13_gate.json",
+      "sha256": "8851fb2f0be085bd43821267327e6623c4827d54cddd7abe02a38bbd837d158c",
+      "size_bytes": 1279,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub8_seed42_gate.json",
+      "sha256": "43518d6ef144aa2fdf9eb78a46b53c4648f406172a8503498fec849736c89ea1",
+      "size_bytes": 1277,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub8_seed7_gate.json",
+      "sha256": "0e1d3af40b8946323023b602a2bceb260f408d07c2df601bad6f7eaa4ac5024c",
+      "size_bytes": 1273,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub9_seed13_gate.json",
+      "sha256": "e834da94934498c0b928bbbb7090710c1133ffb8d24ed51d94ab89a5b2e5ed7d",
+      "size_bytes": 1281,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub9_seed42_gate.json",
+      "sha256": "183c7335bb3570f9fc6dc6ef9173e8126bc05d8953e681822787d3883fee5175",
+      "size_bytes": 1277,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_regional_dsf_results.tar.gz",
+      "member": "results_reviewer_regional_dsf/structured_dsf/router_structured_dsf_sub9_seed7_gate.json",
+      "sha256": "9953a08559e9cef8419b60428c64860d597a15c854acc3ac52f81c88e7d93046",
+      "size_bytes": 1275,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub1_seed13_gate.json",
+      "sha256": "4206ac2820cc6e52ff3c10c37309334d5177742240c94da52183a21c3e1330aa",
+      "size_bytes": 1345,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub1_seed42_gate.json",
+      "sha256": "2924f108cb7a90bcc1f3a0f6915e627bc1971ca624e54b748920631e3af8e62f",
+      "size_bytes": 1346,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub1_seed7_gate.json",
+      "sha256": "4f3c54726a8e22aa5768534ce077e7fe0b16458745798562dae16c9cd83f948b",
+      "size_bytes": 1342,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub2_seed13_gate.json",
+      "sha256": "91f844939ed5d2a3633d4ff9b0fd813668f503fa8ceea5387e2a9be5fa5701a0",
+      "size_bytes": 1345,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub2_seed42_gate.json",
+      "sha256": "8ed903127f314b340024784345552a609fe6f3740b4ac72d58e50edde8855d57",
+      "size_bytes": 1347,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub2_seed7_gate.json",
+      "sha256": "4de319387fe4ce9924202bba294a7996f0e8d04c04eb13e7ef4ee2885cf13f51",
+      "size_bytes": 1343,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub3_seed13_gate.json",
+      "sha256": "e8d8638cf3ae70e77e812213e4a77683491e7f39d1a2b293c55944f134dc7a04",
+      "size_bytes": 1343,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub3_seed42_gate.json",
+      "sha256": "d7060456222b99876d2ba65ad6bf8ec01248b3ae3fe970567fa83e31eebf2cbf",
+      "size_bytes": 1345,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub3_seed7_gate.json",
+      "sha256": "4c759ed5db0e5299fbc2e2798f6c4b6125212fef453105755ec389be382d175b",
+      "size_bytes": 1340,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub4_seed13_gate.json",
+      "sha256": "b8e963a6ba6e9eff8f33876f0f9b0252213f710e6dc9b96482d49d9b859593a6",
+      "size_bytes": 1347,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub4_seed42_gate.json",
+      "sha256": "8742896374526334c145bde07b0a1daaf144056968c72cdb06b2f6e136459e1d",
+      "size_bytes": 1348,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub4_seed7_gate.json",
+      "sha256": "2450a8221909444175d6fbfb17833c518c521a4e1ba11ddeba756af05a45f51b",
+      "size_bytes": 1342,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub5_seed13_gate.json",
+      "sha256": "4888398f8e325f25c75b0c0de8c0463f4970fca528837a85b1415c09549b293f",
+      "size_bytes": 1345,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub5_seed42_gate.json",
+      "sha256": "55bdf7897173f09ce7dc5ec6a4e1db1f5c6342a954bab984d59b414db664377a",
+      "size_bytes": 1344,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub5_seed7_gate.json",
+      "sha256": "110276a57a438e9a7c4f6b562015c0234344d34de63e9548daf5face8ed0ed35",
+      "size_bytes": 1341,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub6_seed13_gate.json",
+      "sha256": "bb25dbe51060f434516803bf7a5f14e535ace922cff89f628dfbf9308e9bc734",
+      "size_bytes": 1346,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub6_seed42_gate.json",
+      "sha256": "f75b2631f642751b8f0ed69c99c7501977f6a8c986bb9775e9acf441a975918c",
+      "size_bytes": 1345,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub6_seed7_gate.json",
+      "sha256": "a08bc584e2bb5950e7b6373d9ca0573294407a3d045d9452b72799e48a3819db",
+      "size_bytes": 1341,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub7_seed13_gate.json",
+      "sha256": "630896d2ccd34afb49defde22c694e35adf58b29d21b81d41a7e8448fe7b0a1b",
+      "size_bytes": 1346,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub7_seed42_gate.json",
+      "sha256": "426e3e25f750bbc292e9dab56a725279d330d75de1f2ef646ab71cbdb4995f61",
+      "size_bytes": 1348,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub7_seed7_gate.json",
+      "sha256": "b6c22bcd291bc69c5ffe88a799107d3580d1812eb4baf02e0393d8dc7e3324e3",
+      "size_bytes": 1342,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub8_seed13_gate.json",
+      "sha256": "2ed9f79cb770877243a370896f618517a251576132370bc9b5e8ee8f4e11b897",
+      "size_bytes": 1347,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub8_seed42_gate.json",
+      "sha256": "2e06dac921e3bc5a5d69853ec22b8241cc347f338268f26d2cdd1aeabced7937",
+      "size_bytes": 1346,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub8_seed7_gate.json",
+      "sha256": "4a9b00e1c48b147e8a2ed989143ea06e6514baeaacd3d81647b3df6b9bdf59b9",
+      "size_bytes": 1343,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub9_seed13_gate.json",
+      "sha256": "0d49c068c0c6afcbcbf8dc8035f98773ceb5cb1a719ef98643f8c838c00ff0f8",
+      "size_bytes": 1348,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub9_seed42_gate.json",
+      "sha256": "ddf046012f246f365dc316518d10ffef9e498db1d072ba7a91d882a5f60f31c4",
+      "size_bytes": 1344,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/bnci004/router_bnci004_sub9_seed7_gate.json",
+      "sha256": "d309f2fb98992f55f8da7dd8581c61c1461a16a2ccd09ff25083315f054842a8",
+      "size_bytes": 1341,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub1_seed13_gate.json",
+      "sha256": "b4a913cf9cc95ea5b8d3d45aa22db3d35ab466ffb5e04cf325d1474c3d07219c",
+      "size_bytes": 1425,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub1_seed42_gate.json",
+      "sha256": "438bf3ef9c10275f6ee77e128ecc48ebd98bf7f2215c4865408563aadefdaa98",
+      "size_bytes": 1423,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub1_seed7_gate.json",
+      "sha256": "9093f1864e810a2337644a40be3b7a0195c7e0d268aa2c19accafd1af8efd743",
+      "size_bytes": 1424,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub2_seed13_gate.json",
+      "sha256": "155de4f6e040424e7e93dbd1c72dba706fd64aef8196012fb7f6fb8a41cb2dfe",
+      "size_bytes": 1422,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub2_seed42_gate.json",
+      "sha256": "5855509d4d9500af55ec80fcf0c95b4b5a56f8e3fbc6c341938be0c8c7af3246",
+      "size_bytes": 1423,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub2_seed7_gate.json",
+      "sha256": "57f2b7ab07f3ea5fbd662ade6974eccc9d6d76c092e1a8ebd6fdd49078425568",
+      "size_bytes": 1419,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub3_seed13_gate.json",
+      "sha256": "ee1c57ab04dc2235beda48adfb9a30c7ba6eae67cf2501ae88591453ddcebe6d",
+      "size_bytes": 1425,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub3_seed42_gate.json",
+      "sha256": "8c22b3310e008328e2400a97d9cb61d91049dc12c8e1aac8e70b35a53916421f",
+      "size_bytes": 1425,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub3_seed7_gate.json",
+      "sha256": "7e32aebaadf3d414b97ff202c34731ada17331d74e2f20727618e0c9307bf531",
+      "size_bytes": 1421,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub4_seed13_gate.json",
+      "sha256": "9db9ecc6178b95567845465f510e550425ea9e448b368d87b5a658237af5367a",
+      "size_bytes": 1423,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub4_seed42_gate.json",
+      "sha256": "c475d326828de337db65683526c0fc1fdb51258dda79c8cb6ca8da6cb69874cc",
+      "size_bytes": 1425,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub4_seed7_gate.json",
+      "sha256": "5e910710ca772e2e9f7b4d3135737207d3f2de5149ac60ade6bd6cf286e90d69",
+      "size_bytes": 1420,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub5_seed13_gate.json",
+      "sha256": "e412f8d627c8e2cc6917ad4295cf569cb8a4ac16f3dcaff71e1e398bbd2ca7ca",
+      "size_bytes": 1425,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub5_seed42_gate.json",
+      "sha256": "129812840a7272783e0096e68096366744e16777de3c1050c40011a2a9b51591",
+      "size_bytes": 1424,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub5_seed7_gate.json",
+      "sha256": "5ba3274935d084aef1f3d2603051d25f426623d6e4f9a52d71b0ea8d470f9137",
+      "size_bytes": 1419,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub6_seed13_gate.json",
+      "sha256": "b3c24c138749bec417efedca01d2ef8ea054a44b61b5e66056a183f9884e0a84",
+      "size_bytes": 1425,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub6_seed42_gate.json",
+      "sha256": "735004297a30a7b93fbd0c5fed28bee23339a2d46c8680fdbd21774fd94cfeff",
+      "size_bytes": 1423,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub6_seed7_gate.json",
+      "sha256": "d47bf99fecf044362af5c3c20109218dce8a8630f71f74eadd5b613bc3a013f1",
+      "size_bytes": 1420,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub7_seed13_gate.json",
+      "sha256": "1d49507e1b4d332fe5fda128c570a93b940d32f904cd932a376d7ad6d4e61bdc",
+      "size_bytes": 1423,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub7_seed42_gate.json",
+      "sha256": "7300b0fcaf70b92a673ee780f8a06a13d5658e79536a383221d6e3d7aaf9e60d",
+      "size_bytes": 1424,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub7_seed7_gate.json",
+      "sha256": "bf82100df6a8257af7d85f74e3f458cb67a4fc55141bac2cb74f52d4c12fa22f",
+      "size_bytes": 1422,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub8_seed13_gate.json",
+      "sha256": "70976e9d9f214e76c581dbf8067bf340ea5d4304e5e4e324c71a56d11f1ee684",
+      "size_bytes": 1422,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub8_seed42_gate.json",
+      "sha256": "e0c67883eb494892d53289e6b342b230af56db8a4371b60f45f94dc5069b27a1",
+      "size_bytes": 1426,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub8_seed7_gate.json",
+      "sha256": "abed27bcc3a20e3fdf42ea926de17774598d5931ce6ac610d18028b706ce117d",
+      "size_bytes": 1423,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub9_seed13_gate.json",
+      "sha256": "b3a0f6b4011a0de70a3e055a6e0d2f2617e6491a5de81cd4b080930f495cd746",
+      "size_bytes": 1424,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub9_seed42_gate.json",
+      "sha256": "b474ea8cfe3ca68deafefe67730e27fe0c661a2fe1d7c0c7c2b5f8db4157221d",
+      "size_bytes": 1425,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/interpolation/router_interpolation_sub9_seed7_gate.json",
+      "sha256": "af589d436ed4b3ec09513ebb0354edad00e0430c4484a9f03286dfad691ba50a",
+      "size_bytes": 1420,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub10_seed13_gate.json",
+      "sha256": "b5068d6eccc63877bb87059188526c123be0bb01945bbe4c860c450badf5e513",
+      "size_bytes": 1455,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub10_seed42_gate.json",
+      "sha256": "3585306b97759d474e1830a194a999b4150a6ec603edbc4f6271164b5c77c731",
+      "size_bytes": 1456,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub10_seed7_gate.json",
+      "sha256": "94b2805fb4bbfd658fd704d93958e036e0ca9bc628b33708053a5e417153a373",
+      "size_bytes": 1450,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub11_seed13_gate.json",
+      "sha256": "81134cfa9ffba00cfb8357c16b6048371558fd2e7ab6d1962ea81c7ca6af9bdd",
+      "size_bytes": 1456,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub11_seed42_gate.json",
+      "sha256": "9fa138e6c4a714a12d3fbb2e6e63b157bebafd39069a0cfc8382e5fe13f451fb",
+      "size_bytes": 1454,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub11_seed7_gate.json",
+      "sha256": "5d8ebe325f36657f99ddd429bccad91239e07467cdbdc38e186f5452ea3c2b97",
+      "size_bytes": 1451,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub12_seed13_gate.json",
+      "sha256": "6c24cdc0c5951a32fec16ec09976ca6191a257c98dd6deeddf9e7af0a85bc930",
+      "size_bytes": 1452,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub12_seed42_gate.json",
+      "sha256": "a9108d8edc227d1b2ed041abb039cd46e0db0bed20254acc75f11618188de15e",
+      "size_bytes": 1455,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub12_seed7_gate.json",
+      "sha256": "6765b746cde001e7ea688a60e3a002278a59e46584e937ca8545e834b4fdb02a",
+      "size_bytes": 1449,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub1_seed13_gate.json",
+      "sha256": "69fe14daea506ae12a7c8c2dfd1becaf45f9d19cd908db03f7d057437e053d9d",
+      "size_bytes": 1451,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub1_seed42_gate.json",
+      "sha256": "6250fda67081207891ec238620f19b4f4c4a5b8727d705db31cdbae5b42ffa6f",
+      "size_bytes": 1451,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub1_seed7_gate.json",
+      "sha256": "ce776919f38c82a1aed3807a8833240881849252378b6248aff1cd1837305524",
+      "size_bytes": 1449,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub2_seed13_gate.json",
+      "sha256": "7d41a84ed478b0222a970a8e03c34cfcd1412ecc608c76b8fa12033f761c62e3",
+      "size_bytes": 1448,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub2_seed42_gate.json",
+      "sha256": "9e4a368d45448d0e0fb026479670e6c73027d18448e6d9742e896351445836d4",
+      "size_bytes": 1450,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub2_seed7_gate.json",
+      "sha256": "56e7f4c185c8c8f7a1995b65338ef9828589c1e3e397ee57cedeaeec2624c114",
+      "size_bytes": 1449,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub3_seed13_gate.json",
+      "sha256": "981468e2de4c466986d7b6a51410ac102aa17c129f5bb9004ae05e19c9c0024c",
+      "size_bytes": 1451,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub3_seed42_gate.json",
+      "sha256": "1c0f369575a9a6f21e56123a4262032884c725892b6a0d0ad392f204de684d03",
+      "size_bytes": 1448,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub3_seed7_gate.json",
+      "sha256": "b074c8e91402afe4436f5977a61b2fcc6959620cc87703e91bda2020a45dfceb",
+      "size_bytes": 1447,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub4_seed13_gate.json",
+      "sha256": "d5ae86e028607a8d4efbdf17993669c136581062b3a999277b519ec6bd31cdd2",
+      "size_bytes": 1453,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub4_seed42_gate.json",
+      "sha256": "065640f64738182528c0ff8003c8e1179f3f0c007de2c5ebcc9bcdc9cf88c477",
+      "size_bytes": 1450,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub4_seed7_gate.json",
+      "sha256": "ebe7dd195aef9c2b4945885fd26fade6e96b27dcb27c3ab8e34fa5ab9c95b4ce",
+      "size_bytes": 1445,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub5_seed13_gate.json",
+      "sha256": "831018323b6595eb00eeb0d62b796784227d34c5163c3afc7c45116195e9713f",
+      "size_bytes": 1448,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub5_seed42_gate.json",
+      "sha256": "a79d4690e9ad38ec6f65d93fd91445f491d85f3173d9dbcf6b12bddefe55c009",
+      "size_bytes": 1453,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub5_seed7_gate.json",
+      "sha256": "5e08dfebb956c7d7e44cc204a5a13d4312f98fa16f1f66b669331dc485496e4f",
+      "size_bytes": 1443,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub6_seed13_gate.json",
+      "sha256": "3219061777ec4f92cd79c211ff26b3f228b1453c19ef0fc1cc546f05c44630b2",
+      "size_bytes": 1450,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub6_seed42_gate.json",
+      "sha256": "42d74ee3d4af4c78c9384292be65afaf70fcb7fcff23873bf35c5972c47e49c5",
+      "size_bytes": 1451,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub6_seed7_gate.json",
+      "sha256": "ea437bd1d012a94c402c3001aed4f885bf64454845073caaaa3738f1af6113de",
+      "size_bytes": 1445,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub7_seed13_gate.json",
+      "sha256": "0eaa8f28e200bbf1b9f971d027733e1cbbb2c589ba2cf660b2e7715097bb426e",
+      "size_bytes": 1450,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub7_seed42_gate.json",
+      "sha256": "2f74147a92a43ceb4e75a97d33175c55d7ef2159786e2dd2334a894e29810c07",
+      "size_bytes": 1448,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub7_seed7_gate.json",
+      "sha256": "86fb1975edce0177dab58ad6d729ce3b40f5f33ea46e2e59927aa2f4dd6c6320",
+      "size_bytes": 1443,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub8_seed13_gate.json",
+      "sha256": "c74bc30144d261f5f23c82c1a96d760af17d7f73d831c940648175184dc84ad1",
+      "size_bytes": 1451,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub8_seed42_gate.json",
+      "sha256": "f71e425df099dd70eca1e6c88ca214926ab4dbb718350aef3143bd88f4336c74",
+      "size_bytes": 1449,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub8_seed7_gate.json",
+      "sha256": "6f90e8cac15dac58aafffabffeca3afadb28ae8220356325aed26522e90f7ca6",
+      "size_bytes": 1445,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub9_seed13_gate.json",
+      "sha256": "ba3b03c22edeb414b2a6c7900e30a1a42cea886fe39b154ffc5569a516a7c56f",
+      "size_bytes": 1453,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub9_seed42_gate.json",
+      "sha256": "38215aa2fdd1672fbbf1f15cb3948811cd641be4df06d8f1b1e5318cb2c26619",
+      "size_bytes": 1450,
+      "metadata_file": "metadata/evaluation_configs.json"
+    },
+    {
+      "archive": "01/reviewer_remaining_results.tar.gz",
+      "member": "results_reviewer_remaining/physionet/router_physionet_sub9_seed7_gate.json",
+      "sha256": "592c6cb37e3e727e9b3ed0e3f9149ca9319bde118a2a1157e7b7f84d7fe4ded4",
+      "size_bytes": 1445,
+      "metadata_file": "metadata/evaluation_configs.json"
+    }
+  ],
+  "metadata_files": [
+    {
+      "file": "metadata/evaluation_configs.json",
+      "sha256": "e1931632e0d69ebb6211dd54239b7f91fb11f4111e1956ffb0f2c28fc168ec23",
+      "size_bytes": 294328
+    },
+    {
+      "file": "metadata/physionet_mi_manifest.json",
+      "sha256": "6ebdfc4b7e445559fd4547be190496aac93f2d16339b2f69ba1b3303cff646be",
+      "size_bytes": 16573
+    }
+  ]
+}
