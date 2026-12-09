@@ -1,6 +1,0 @@
-comparison,rate_key,missing_rate,removed_channels,total_channels,n_subjects,seeds_per_subject,reference_method,target_method,reference_accuracy_pct,target_accuracy_pct,reference_subject_sd_pct,target_subject_sd_pct,difference_pp,subjects_improved,subjects_tied,exact_p,holm_p,p_scope
-adaptive_vs_fixed,0.0,0.0,0,22,9,3,Fixed fusion,Adaptive routing,64.23611177338493,66.3708844670543,10.093694025491413,12.7550168462807,2.134772693669355,7,0,0.09765625,0.29296875,Holm across individual rates
-adaptive_vs_fixed,0.25,0.25,6,22,9,3,Fixed fusion,Adaptive routing,57.96039093423773,61.43261282532303,10.303165355999127,12.447615789392646,3.472221891085308,8,0,0.0078125,0.03125,Holm across individual rates
-adaptive_vs_fixed,0.5,0.5,11,22,9,3,Fixed fusion,Adaptive routing,51.29886832502153,50.73302421304915,9.20098448891746,10.259063161545987,-0.5658441119723838,2,0,0.20703125,0.4140625,Holm across individual rates
-adaptive_vs_fixed,0.75,0.75,16,22,9,3,Fixed fusion,Adaptive routing,43.31275743466836,44.53446489793283,6.702423008414028,7.954760992748214,1.2217074632644653,7,0,0.359375,0.4140625,Holm across individual rates
-adaptive_vs_fixed,avg_all,,,22,9,3,Fixed fusion,Adaptive routing,54.202032116828136,55.76774660083983,8.876263415173963,10.759638753630629,1.5657144840116863,6,0,0.08203125,,unadjusted exploratory aggregate
