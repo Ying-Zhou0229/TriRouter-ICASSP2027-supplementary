@@ -1,5 +1,0 @@
-comparison,rate_key,missing_rate,removed_channels,total_channels,n_subjects,seeds_per_subject,reference_method,target_method,reference_accuracy_pct,target_accuracy_pct,reference_subject_sd_pct,target_subject_sd_pct,difference_pp,subjects_improved,subjects_tied,exact_p,holm_p,p_scope
-trirouter_vs_dsf,0.25,0.25,6,22,9,3,DSF-CTNet,TriRouter,65.76646135913002,61.74125505818261,11.612317955879597,12.233132500399302,-4.025206300947402,0,0,0.00390625,0.01171875,Holm across individual rates
-trirouter_vs_dsf,0.5,0.5,11,22,9,3,DSF-CTNet,TriRouter,49.909979656890584,51.89043228273038,8.031435740809053,8.991163690556112,1.980452625839799,5,0,0.44921875,0.44921875,Holm across individual rates
-trirouter_vs_dsf,0.75,0.75,16,22,9,3,DSF-CTNet,TriRouter,37.9501031504737,43.77572039763133,5.950651797060778,7.660729923079036,5.825617247157626,6,0,0.05859375,0.1171875,Holm across individual rates
-trirouter_vs_dsf,avg_all,,,22,9,3,DSF-CTNet,TriRouter,51.2088480554981,52.46913591284811,7.687834456702521,9.446155122864281,1.2602878573500065,5,0,0.5078125,,unadjusted exploratory aggregate
